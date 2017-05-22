@@ -8,7 +8,7 @@ SUSI Test Servers by Contributors
 | [chashmeetsingh](https://github.com/chashmeetsingh)  |   |
 | [chiragw15](https://github.com/chiragw15)  |   |
 | [DravitLochan](https://github.com/DravitLochan)  |   |
-| [dynamitechetan](https://github.com/dynamitechetan)  |   |
+| [dynamitechetan](https://github.com/dynamitechetan)  |  http://130.211.179.68/  |
 | [fluepke](https://github.com/fluepke)  |   |
 | [isuruAb](https://github.com/isuruAb)  |   |
 | [jyoth1raditya](https://github.com/jyoth1raditya)  |   |
