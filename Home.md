@@ -17,4 +17,4 @@ SUSI Test Servers by Contributors
 | [mayank408](https://github.com/mayank408)  |  http://susitesting.ga/ |
 | [rishiraj824](https://github.com/rishiraj824)  |   |
 | [saurabhjn76](https://github.com/saurabhjn76)  | http://35.184.131.178/  |
-| [uday96](https://github.com/uday96)  |   |
+| [uday96](https://github.com/uday96)  |  http://104.197.148.190/ |
