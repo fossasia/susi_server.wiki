@@ -10,7 +10,7 @@ SUSI Test Servers by Contributors
 | [DravitLochan](https://github.com/DravitLochan)  | http://104.154.59.0/  |
 | [dynamitechetan](https://github.com/dynamitechetan)  |  http://130.211.179.68/  |
 | [fluepke](https://github.com/fluepke)  |   |
-| [isuruAb](https://github.com/isuruAb)  |   |
+| [isuruAb](https://github.com/isuruAb)  | http://162.222.176.236/  |
 | [jyoth1raditya](https://github.com/jyoth1raditya)  |  http://146.148.68.37 |
 | [madhavrathi](https://github.com/madhavrathi)  | http://104.154.32.156 |
 | [Manveer695](https://github.com/Manveer695)  |   |
