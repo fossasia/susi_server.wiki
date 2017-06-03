@@ -12,7 +12,7 @@ SUSI Test Servers by Contributors
 | [fluepke](https://github.com/fluepke)  |   |
 | [isuruAb](https://github.com/isuruAb)  | http://162.222.176.236/  |
 | [jyoth1raditya](https://github.com/jyoth1raditya)  |  http://146.148.68.37 |
-| [madhavrathi](https://github.com/madhavrathi)  | http://104.154.32.156 |
+| [madhavrathi](https://github.com/madhavrathi)  | http://104.197.146.27/ |
 | [Manveer695](https://github.com/Manveer695)  |   |
 | [mayank408](https://github.com/mayank408)  |  http://susitesting.ga/ |
 | [rishiraj824](https://github.com/rishiraj824)  | http://104.154.206.27/  |
