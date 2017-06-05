@@ -5,7 +5,7 @@ SUSI Test Servers by Contributors
 | [amitiwary999](https://github.com//amitiwary999)  |   |
 | [AliAyub007](https://github.com/AliAyub007) | http://104.154.129.245/  |
 | [betterclever](https://github.com/betterclever) | http://104.198.32.176/  |
-| [chashmeetsingh](https://github.com/chashmeetsingh)  | http://162.243.87.170 |
+| [chashmeetsingh](https://github.com/chashmeetsingh)  | http://104.155.154.235/ |
 | [chiragw15](https://github.com/chiragw15)  | http://104.198.23.5/ |
 | [DravitLochan](https://github.com/DravitLochan)  | http://104.154.59.0/  |
 | [dynamitechetan](https://github.com/dynamitechetan)  |  http://130.211.179.68/  |
