@@ -2,7 +2,7 @@ SUSI Test Servers by Contributors
 
 | Contributor  | URL  |
 |---|---|
-| [amitiwary999](https://github.com//amitiwary999)  |   |
+| [amitiwary999](https://github.com//amitiwary999)  | http://104.154.19.73/  |
 | [AliAyub007](https://github.com/AliAyub007) | http://104.154.129.245/  |
 | [betterclever](https://github.com/betterclever) | http://104.198.32.176/  |
 | [chashmeetsingh](https://github.com/chashmeetsingh)  | http://104.155.154.235/ |
