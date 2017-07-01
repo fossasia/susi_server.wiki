@@ -9,7 +9,6 @@ SUSI Test Servers by Contributors
 | [chiragw15](https://github.com/chiragw15)  | http://104.198.23.5/ |
 | [DravitLochan](https://github.com/DravitLochan)  | http://104.154.59.0/  |
 | [dynamitechetan](https://github.com/dynamitechetan)  |  http://130.211.179.68/  |
-| [fluepke](https://github.com/fluepke)  |   |
 | [isuruAb](https://github.com/isuruAb)  | http://162.222.176.236/  |
 | [jyoth1raditya](https://github.com/jyoth1raditya)  |  http://146.148.68.37 |
 | [madhavrathi](https://github.com/madhavrathi)  | http://104.197.146.27/ |
@@ -18,3 +17,5 @@ SUSI Test Servers by Contributors
 | [rishiraj824](https://github.com/rishiraj824)  | http://104.154.206.27/  |
 | [saurabhjn76](https://github.com/saurabhjn76)  | http://35.184.131.178/  |
 | [uday96](https://github.com/uday96)  |  http://104.197.148.190/ |
+| [meriki](https://github.com/meriki)  |   |
+| [aksh98](https://github.com/aksh98)  |   |
