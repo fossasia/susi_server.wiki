@@ -9,4 +9,4 @@ SUSI Test Servers by Contributors
 | [Github User Name](https://github.com/fossasia)  | SUSI.AI Server  | SUSI AI Webchat | SUSI.AI Skills CMS |
 | [DNS-404](https://github.com/DNS-404)  | http://104.197.84.79/ | http://furry-love.surge.sh/ | http://nice-work.surge.sh/ |
 | [PrP-11](https://github.com/PrP-11)  | http://35.232.255.25 | SUSI AI Webchat | SUSI.AI Skills CMS |
-| [stealthanthrax](https://github.com/stealthanthrax)  | SUSI.AI Server | thin-boundary.surge.sh | SUSI.AI Skills CMS |
+| [stealthanthrax](https://github.com/stealthanthrax)  | SUSI.AI Server | https://thin-boundary.surge.sh | SUSI.AI Skills CMS |
