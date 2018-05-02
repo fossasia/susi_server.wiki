@@ -7,3 +7,4 @@ SUSI Test Servers by Contributors
 | [anshumanv](https://github.com/anshumanv)  | SUSI.AI Server  | https://susi-web-chat.surge.sh/ | https://susi-skill-cms.surge.sh/ |
 | [batbrain7](https://github.com/batbrain7)  | SUSI.AI Server  | https://helpful-border.surge.sh | https://teeny-tiny-glove.surge.sh |
 | [Github User Name](https://github.com/fossasia)  | SUSI.AI Server  | SUSI AI Webchat | SUSI.AI Skills CMS |
+| [DNS-404](https://github.com/DNS-404)  | http://35.200.233.19 | SUSI AI Webchat | SUSI.AI Skills CMS |
