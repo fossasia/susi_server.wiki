@@ -2,7 +2,7 @@ SUSI Test Servers by Contributors
 
 | Contributor  | SUSI.AI Server  | SUSI AI Webchat | SUSI.AI Skills CMS |
 |---|---|---|---|
-| [akshatnitd](https://github.com/akshatnitd)  | https://susiserver-akshatnitd.herokuapp.com/ and http://35.232.244.121 | http://susichat-akshatnitd.surge.sh | SUSI.AI Skills CMS |
+| [akshatnitd](https://github.com/akshatnitd)  | https://susiserver-akshatnitd.herokuapp.com/ and http://35.232.244.121 | https://susichat-akshatnitd.surge.sh | https://akshatnitd-skillscms.surge.sh/ |
 | [Akshat-Jain](https://github.com/Akshat-Jain)  | http://35.200.233.19 | SUSI AI Webchat | SUSI.AI Skills CMS |
 | [anshumanv](https://github.com/anshumanv)  | SUSI.AI Server  | https://susi-web-chat.surge.sh/ | https://susi-skill-cms.surge.sh/ |
 | [batbrain7](https://github.com/batbrain7)  | http://35.188.96.245  | https://helpful-border.surge.sh | https://teeny-tiny-glove.surge.sh |
