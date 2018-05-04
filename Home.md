@@ -11,3 +11,4 @@ SUSI Test Servers by Contributors
 | [PrP-11](https://github.com/SUSI.AI Skills CMSPrP-11)  | http://35.232.255.25 | http://rotten-humor.surge.sh/ | http://soft-process.surge.sh/ |
 | [stealthanthrax](https://github.com/stealthanthrax)  | https://104.198.208.229/ | https://thin-boundary.surge.sh | https://long-toy.surge.sh |
 | [AnupKumarPanwar](https://github.com/AnupKumarPanwar)  | http://35.200.236.12/ | http://susi-ai-chat.surge.sh/ | http://susi--cms.surge.sh/ |
+| [hkedia321](https://github.com/hkedia321)  | http://35.196.155.141/ | http://susiaiweb-hkedia321.surge.sh | SUSI.AI Skills CMS |
