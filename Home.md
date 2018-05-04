@@ -10,4 +10,4 @@ SUSI Test Servers by Contributors
 | [DNS-404](https://github.com/DNS-404)  | http://104.197.84.79/ | http://furry-love.surge.sh/ | http://nice-work.surge.sh/ |
 | [PrP-11](https://github.com/SUSI.AI Skills CMSPrP-11)  | http://35.232.255.25 | http://rotten-humor.surge.sh/ | http://soft-process.surge.sh/ |
 | [stealthanthrax](https://github.com/stealthanthrax)  | https://104.198.208.229/ | https://thin-boundary.surge.sh | https://long-toy.surge.sh |
-| [AnupKumarPanwar](https://github.com/AnupKumarPanwar)  | http://35.200.236.12/ | SUSI AI Webchat | http://susi--cms.surge.sh/ |
+| [AnupKumarPanwar](https://github.com/AnupKumarPanwar)  | http://35.200.236.12/ | http://susi-ai-chat.surge.sh/ | http://susi--cms.surge.sh/ |
